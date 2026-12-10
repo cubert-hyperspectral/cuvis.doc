@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>cuvis.AcquisitionContext &mdash; Cuvis SDK 3.2.1 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
 
   
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -113,7 +113,7 @@
             <span class="bp">self</span><span class="o">.</span><span class="n">_handle</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">p_int_value</span><span class="p">(</span><span class="n">_ptr</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="k">raise</span> <span class="n">SDKException</span><span class="p">(</span>
-                <span class="s2">&quot;Could not interpret input of type </span><span class="si">{}</span><span class="s2">.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">base</span><span class="p">)))</span>
+                <span class="s2">"Could not interpret input of type </span><span class="si">{}</span><span class="s2">."</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">base</span><span class="p">)))</span>
         <span class="k">pass</span>
 
     <span class="nd">@property</span>
@@ -406,7 +406,7 @@
             <span class="n">session</span><span class="o">.</span><span class="n">session_no</span> <span class="o">=</span> <span class="n">val</span><span class="o">.</span><span class="n">session_number</span>
         <span class="k">except</span> <span class="ne">KeyError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="s2">&quot;Missing </span><span class="si">{}</span><span class="s2"> in SessionFile Info dictionary.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">e</span><span class="p">))</span>
+                <span class="s2">"Missing </span><span class="si">{}</span><span class="s2"> in SessionFile Info dictionary."</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">e</span><span class="p">))</span>
         <span class="k">if</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">status_ok</span> <span class="o">!=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">cuvis_acq_cont_set_session_info</span><span class="p">(</span>
                 <span class="bp">self</span><span class="o">.</span><span class="n">_handle</span><span class="p">,</span> <span class="n">session</span><span class="p">):</span>
             <span class="k">raise</span> <span class="n">SDKException</span><span class="p">()</span>
@@ -603,9 +603,9 @@
 <div class="viewcode-block" id="AcquisitionContext.register_state_change_callback">
 <a class="viewcode-back" href="../../pythonwrapper.html#cuvis.AcquisitionContext.AcquisitionContext.register_state_change_callback">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">register_state_change_callback</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">HardwareState</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]]],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="kc">None</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">reset_state_change_callback</span><span class="p">()</span>
 
         <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_internal_state_loop</span><span class="p">():</span>
@@ -641,9 +641,9 @@
 <div class="viewcode-block" id="AcquisitionContext.reset_state_change_callback">
 <a class="viewcode-back" href="../../pythonwrapper.html#cuvis.AcquisitionContext.AcquisitionContext.reset_state_change_callback">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">reset_state_change_callback</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_state_poll_task</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_state_poll_task</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_state_poll_task</span> <span class="o">=</span> <span class="kc">None</span></div>
@@ -652,9 +652,9 @@
 <div class="viewcode-block" id="AcquisitionContext.components">
 <a class="viewcode-back" href="../../pythonwrapper.html#cuvis.AcquisitionContext.AcquisitionContext.components">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">components</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Returns an iterator over all components</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">component_count</span><span class="p">):</span>
             <span class="k">yield</span> <span class="n">Component</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span>
         <span class="k">pass</span></div>
@@ -667,22 +667,22 @@
         <span class="bp">self</span><span class="o">.</span><span class="n">_handle</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">p_int_value</span><span class="p">(</span><span class="n">_ptr</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__deepcopy__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">memo</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.&#39;&#39;&#39;</span>
-        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">&#39;Deep copying is not supported for AcquisitionContext&#39;</span><span class="p">)</span>
+<span class="w">        </span><span class="sd">'''This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.'''</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">'Deep copying is not supported for AcquisitionContext'</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__copy__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.&#39;&#39;&#39;</span>
+<span class="w">        </span><span class="sd">'''This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.'''</span>
         <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span>
-            <span class="s1">&#39;Shallow copying is not supported for AcquisitionContext&#39;</span><span class="p">)</span></div>
+            <span class="s1">'Shallow copying is not supported for AcquisitionContext'</span><span class="p">)</span></div>
 
 
 
 <div class="viewcode-block" id="Component">
 <a class="viewcode-back" href="../../pythonwrapper.html#cuvis.AcquisitionContext.Component">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">Component</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">acq</span><span class="p">:</span> <span class="n">AcquisitionContext</span><span class="p">,</span> <span class="n">idx</span><span class="p">:</span> <span class="nb">int</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_acq</span> <span class="o">=</span> <span class="n">acq</span>

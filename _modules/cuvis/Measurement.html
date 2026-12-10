@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>cuvis.Measurement &mdash; Cuvis SDK 3.2.1 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
 
   
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -119,7 +119,7 @@
             <span class="n">base</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">base</span><span class="p">)</span>
             <span class="k">if</span> <span class="ow">not</span> <span class="n">base</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
                 <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span>
-                    <span class="s1">&#39;Could not open Measurement. File does not exists.&#39;</span><span class="p">)</span>
+                    <span class="s1">'Could not open Measurement. File does not exists.'</span><span class="p">)</span>
 
             <span class="n">_ptr</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">new_p_int</span><span class="p">()</span>
             <span class="k">if</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">status_ok</span> <span class="o">!=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">cuvis_measurement_load</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">base</span><span class="p">),</span>
@@ -128,7 +128,7 @@
             <span class="bp">self</span><span class="o">.</span><span class="n">_handle</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">p_int_value</span><span class="p">(</span><span class="n">_ptr</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="s2">&quot;Could not open Measurement! Unknown Input&quot;</span><span class="p">)</span>
+                <span class="s2">"Could not open Measurement! Unknown Input"</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">refresh</span><span class="p">()</span>
         <span class="k">pass</span>
 
@@ -186,8 +186,8 @@
                 <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">update</span><span class="p">({</span><span class="n">key</span><span class="p">:</span> <span class="n">ImageData</span><span class="p">(</span><span class="n">img_buf</span><span class="o">=</span><span class="n">data</span><span class="p">,</span>
                                                  <span class="n">dformat</span><span class="o">=</span><span class="n">DataFormat</span><span class="p">[</span>
                                                      <span class="n">data</span><span class="o">.</span><span class="fm">__getattribute__</span><span class="p">(</span>
-                                                         <span class="s2">&quot;format&quot;</span><span class="p">)])})</span>
-                <span class="c1"># print(&quot;image loading time: {}&quot;.format(</span>
+                                                         <span class="s2">"format"</span><span class="p">)])})</span>
+                <span class="c1"># print("image loading time: {}".format(</span>
                 <span class="c1"># datetime.datetime.now() - t0))</span>
             <span class="k">elif</span> <span class="n">cdtype</span> <span class="o">==</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">data_type_string</span><span class="p">:</span>
                 <span class="n">val</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">cuvis_measurement_get_data_string_swig</span><span class="p">(</span>
@@ -204,7 +204,7 @@
                                                                 <span class="n">key</span><span class="p">,</span> <span class="n">info</span><span class="p">)</span>
                 <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">update</span><span class="p">({</span><span class="n">key</span><span class="p">:</span> <span class="n">SensorInfo</span><span class="o">.</span><span class="n">_from_internal</span><span class="p">(</span><span class="n">info</span><span class="p">)})</span>
             <span class="k">else</span><span class="p">:</span>
-                <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">update</span><span class="p">({</span><span class="n">key</span><span class="p">:</span> <span class="s2">&quot;Not Implemented!&quot;</span><span class="p">})</span></div>
+                <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">update</span><span class="p">({</span><span class="n">key</span><span class="p">:</span> <span class="s2">"Not Implemented!"</span><span class="p">})</span></div>
 
 
 <div class="viewcode-block" id="Measurement.save">
@@ -295,11 +295,11 @@
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">cube</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ImageData</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Retrieves or processes the &#39;cube&#39; data for this Measurement.</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Retrieves or processes the 'cube' data for this Measurement.</span>
 
 <span class="sd">        This property prioritizes convenience over strict design principles:</span>
-<span class="sd">        - Attempts to retrieve the &#39;cube&#39; from `self.data`.</span>
+<span class="sd">        - Attempts to retrieve the 'cube' from `self.data`.</span>
 <span class="sd">        - Lazily initializes a `ProcessingContext` if a session is available but uninitialized.</span>
 <span class="sd">        - May trigger expensive processing and modify internal state during property access.</span>
 
@@ -310,30 +310,30 @@
 <span class="sd">        Raises</span>
 <span class="sd">        ------</span>
 <span class="sd">        ValueError</span>
-<span class="sd">            If the &#39;cube&#39; is not available and processing is not possible.</span>
+<span class="sd">            If the 'cube' is not available and processing is not possible.</span>
 
 <span class="sd">        Returns</span>
 <span class="sd">        -------</span>
 <span class="sd">        ImageData</span>
-<span class="sd">            The &#39;cube&#39; data, either retrieved from `self.data` or generated through processing.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">if</span> <span class="s1">&#39;cube&#39;</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">:</span>
-            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;cube&#39;</span><span class="p">)</span>
+<span class="sd">            The 'cube' data, either retrieved from `self.data` or generated through processing.</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="s1">'cube'</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'cube'</span><span class="p">)</span>
         <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_session</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="c1"># try fallback if session is known</span>
             <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_session</span><span class="o">.</span><span class="n">_pc</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="kn">from</span><span class="w"> </span><span class="nn">.ProcessingContext</span><span class="w"> </span><span class="kn">import</span> <span class="n">ProcessingContext</span>
                 <span class="bp">self</span><span class="o">.</span><span class="n">_session</span><span class="o">.</span><span class="n">_pc</span> <span class="o">=</span> <span class="n">ProcessingContext</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_session</span><span class="p">)</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_session</span><span class="o">.</span><span class="n">_pc</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
-            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;cube&#39;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'cube'</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-            <span class="s2">&quot;This Measurement does not have a cube saved. Consider reprocessing with a Processing Context.&quot;</span><span class="p">)</span>
+            <span class="s2">"This Measurement does not have a cube saved. Consider reprocessing with a Processing Context."</span><span class="p">)</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">thumbnail</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="n">thumb</span> <span class="o">=</span> <span class="p">[</span><span class="n">val</span> <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">val</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">items</span><span class="p">()</span> <span class="k">if</span> <span class="s2">&quot;view&quot;</span> <span class="ow">in</span> <span class="n">key</span><span class="p">]</span>
+        <span class="n">thumb</span> <span class="o">=</span> <span class="p">[</span><span class="n">val</span> <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">val</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">items</span><span class="p">()</span> <span class="k">if</span> <span class="s2">"view"</span> <span class="ow">in</span> <span class="n">key</span><span class="p">]</span>
         <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">thumb</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;No thumbnail available. Use cube instead!&quot;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s2">"No thumbnail available. Use cube instead!"</span><span class="p">)</span>
             <span class="k">return</span> <span class="kc">None</span>
         <span class="k">elif</span> <span class="nb">len</span><span class="p">(</span><span class="n">thumb</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
             <span class="k">return</span> <span class="n">thumb</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
@@ -401,8 +401,8 @@
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">()</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__copy__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">memo</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.&#39;&#39;&#39;</span>
-        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">&#39;Shallow copying is not supported for Measurement&#39;</span><span class="p">)</span></div>
+<span class="w">        </span><span class="sd">'''This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.'''</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">'Shallow copying is not supported for Measurement'</span><span class="p">)</span></div>
 
 </pre></div>
 

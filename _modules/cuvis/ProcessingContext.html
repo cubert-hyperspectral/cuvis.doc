@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>cuvis.ProcessingContext &mdash; Cuvis SDK 3.2.1 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
 
   
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -116,7 +116,7 @@
             <span class="bp">self</span><span class="o">.</span><span class="n">_handle</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">p_int_value</span><span class="p">(</span><span class="n">_ptr</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="k">raise</span> <span class="n">SDKException</span><span class="p">(</span>
-                <span class="s2">&quot;could not interpret input of type </span><span class="si">{}</span><span class="s2">.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">base</span><span class="p">)))</span>
+                <span class="s2">"could not interpret input of type </span><span class="si">{}</span><span class="s2">."</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">base</span><span class="p">)))</span>
         <span class="k">pass</span>
 
 <div class="viewcode-block" id="ProcessingContext.apply">
@@ -130,7 +130,7 @@
             <span class="k">return</span> <span class="n">mesu</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="k">raise</span> <span class="n">SDKException</span><span class="p">(</span>
-                <span class="s2">&quot;Can only apply ProcessingContext to Measurement!&quot;</span><span class="p">)</span>
+                <span class="s2">"Can only apply ProcessingContext to Measurement!"</span><span class="p">)</span>
         <span class="k">pass</span></div>
 
 
@@ -240,13 +240,13 @@
         <span class="k">pass</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__deepcopy__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">memo</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.&#39;&#39;&#39;</span>
-        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">&#39;Deep copying is not supported for ProcessingContext&#39;</span><span class="p">)</span>
+<span class="w">        </span><span class="sd">'''This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.'''</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">'Deep copying is not supported for ProcessingContext'</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__copy__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.&#39;&#39;&#39;</span>
+<span class="w">        </span><span class="sd">'''This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.'''</span>
         <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span>
-            <span class="s1">&#39;Shallow copying is not supported for ProcessingContext&#39;</span><span class="p">)</span></div>
+            <span class="s1">'Shallow copying is not supported for ProcessingContext'</span><span class="p">)</span></div>
 
 </pre></div>
 

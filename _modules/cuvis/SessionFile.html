@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>cuvis.SessionFile &mdash; Cuvis SDK 3.2.1 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
 
   
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -101,7 +101,7 @@
             <span class="bp">self</span><span class="o">.</span><span class="n">_handle</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">p_int_value</span><span class="p">(</span><span class="n">_ptr</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span>
-                <span class="s2">&quot;Could not open SessionFile File! File not found!&quot;</span><span class="p">)</span>
+                <span class="s2">"Could not open SessionFile File! File not found!"</span><span class="p">)</span>
 
 <div class="viewcode-block" id="SessionFile.get_measurement">
 <a class="viewcode-back" href="../../pythonwrapper.html#cuvis.SessionFile.SessionFile.get_measurement">[docs]</a>
@@ -138,11 +138,11 @@
         <span class="k">if</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">status_ok</span> <span class="o">!=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">cuvis_session_file_get_thumbnail</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">thumbnail_data</span><span class="p">):</span>
             <span class="k">raise</span> <span class="n">SDKException</span><span class="p">()</span>
 
-        <span class="k">if</span> <span class="n">thumbnail_data</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">format</span> <span class="o">==</span> <span class="n">CUVIS_imbuffer_format</span><span class="p">[</span><span class="s2">&quot;imbuffer_format_uint8&quot;</span><span class="p">]:</span>
+        <span class="k">if</span> <span class="n">thumbnail_data</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">format</span> <span class="o">==</span> <span class="n">CUVIS_imbuffer_format</span><span class="p">[</span><span class="s2">"imbuffer_format_uint8"</span><span class="p">]:</span>
             <span class="k">return</span> <span class="n">ImageData</span><span class="p">(</span><span class="n">img_buf</span><span class="o">=</span><span class="n">thumbnail_data</span><span class="o">.</span><span class="n">data</span><span class="p">,</span>
                              <span class="n">dformat</span><span class="o">=</span><span class="n">thumbnail_data</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">format</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="n">SDKException</span><span class="p">(</span><span class="s2">&quot;Unsupported viewer bit depth!&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="n">SDKException</span><span class="p">(</span><span class="s2">"Unsupported viewer bit depth!"</span><span class="p">)</span>
 
 <div class="viewcode-block" id="SessionFile.get_size">
 <a class="viewcode-back" href="../../pythonwrapper.html#cuvis.SessionFile.SessionFile.get_size">[docs]</a>
@@ -193,12 +193,12 @@
         <span class="bp">self</span><span class="o">.</span><span class="n">_handle</span> <span class="o">=</span> <span class="n">cuvis_il</span><span class="o">.</span><span class="n">p_int_value</span><span class="p">(</span><span class="n">_ptr</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__deepcopy__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">memo</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.&#39;&#39;&#39;</span>
-        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">&#39;Deep copying is not supported for SessionFile&#39;</span><span class="p">)</span>
+<span class="w">        </span><span class="sd">'''This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.'''</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">'Deep copying is not supported for SessionFile'</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__copy__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&#39;&#39;&#39;This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.&#39;&#39;&#39;</span>
-        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">&#39;Shallow copying is not supported for SessionFile&#39;</span><span class="p">)</span></div>
+<span class="w">        </span><span class="sd">'''This functions is not permitted due to the class only keeping a handle, that is managed by the cuvis sdk.'''</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s1">'Shallow copying is not supported for SessionFile'</span><span class="p">)</span></div>
 
 </pre></div>
 
